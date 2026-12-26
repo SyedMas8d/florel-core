@@ -20,8 +20,8 @@
     "phones": ["+971 58 171 7298", "+971 58 171 7098"],
     "whatsapp": ["+971 58 171 7298", "+971 58 171 7098"],
     "contactNames": {
-      "+971 58 171 7298": "Mohamed Sareef",
-      "+971 58 171 7098": "Mohammed Kaif"
+      "+971 58 171 7298": "Manager",
+      "+971 58 171 7098": "Partner"
     },
     "email": "info@florelcoreuae.com",
     "whatsappMessage": "Hello Florel Core, I would like to enquire about your interior design / contracting / renovation services. Please share more information."
@@ -56,7 +56,16 @@
       "summary": "Thoughtful interior concepts designed around your lifestyle, brand, space and budget.",
       "image": "assets/images/services/interior-design.jpg",
       "imageAlt": "Elegant living room interior with neutral tones and rattan pendant lights",
-      "items": ["Concept Development", "Space Planning", "Material Selection", "Furniture & Décor Planning", "Lighting Concepts", "Interior Styling", "Residential Interiors", "Commercial Interiors"]
+      "items": [
+        "Concept Development",
+        "Space Planning",
+        "Material Selection",
+        "Furniture & Décor Planning",
+        "Lighting Concepts",
+        "Interior Styling",
+        "Residential Interiors",
+        "Commercial Interiors"
+      ]
     },
     {
       "id": "2d-3d-design",
@@ -64,7 +73,14 @@
       "summary": "Visualize your space before execution with professional design concepts and detailed 2D and 3D presentations.",
       "image": "assets/images/services/2d-3d-design.jpg",
       "imageAlt": "Designer reviewing architectural floor plan drawings",
-      "items": ["2D Floor Plans", "Furniture Layouts", "Elevations", "3D Interior Visualization", "Concept Development", "Space Planning"]
+      "items": [
+        "2D Floor Plans",
+        "Furniture Layouts",
+        "Elevations",
+        "3D Interior Visualization",
+        "Concept Development",
+        "Space Planning"
+      ]
     },
     {
       "id": "general-contracting",
@@ -72,7 +88,14 @@
       "summary": "Professional project execution combining design coordination, civil works, MEP and finishing under one team.",
       "image": "assets/images/services/general-contracting.jpg",
       "imageAlt": "Construction team working on a building site",
-      "items": ["Project Coordination", "Civil Works", "Renovation", "Fit-Out", "Finishing Works", "Site Supervision"]
+      "items": [
+        "Project Coordination",
+        "Civil Works",
+        "Renovation",
+        "Fit-Out",
+        "Finishing Works",
+        "Site Supervision"
+      ]
     },
     {
       "id": "renovation",
@@ -80,7 +103,14 @@
       "summary": "Transform existing spaces with practical renovation solutions tailored to your requirements.",
       "image": "assets/images/services/renovation.jpg",
       "imageAlt": "Renovated apartment hallway with new wooden flooring",
-      "items": ["Villa Renovation", "Apartment Renovation", "Office Renovation", "Commercial Renovation", "Structural & Civil Modifications", "Finishing Upgrades"]
+      "items": [
+        "Villa Renovation",
+        "Apartment Renovation",
+        "Office Renovation",
+        "Commercial Renovation",
+        "Structural & Civil Modifications",
+        "Finishing Upgrades"
+      ]
     },
     {
       "id": "civil-works",
@@ -88,7 +118,17 @@
       "summary": "Reliable civil and finishing works — from masonry and plastering to tiling, painting and waterproofing.",
       "image": "assets/images/services/civil-works.jpg",
       "imageAlt": "Wall being painted with a paint roller",
-      "items": ["Masonry", "Plastering", "Tiling", "Flooring", "Painting", "Waterproofing", "Partition Works", "Ceiling Works", "General Civil Works"]
+      "items": [
+        "Masonry",
+        "Plastering",
+        "Tiling",
+        "Flooring",
+        "Painting",
+        "Waterproofing",
+        "Partition Works",
+        "Ceiling Works",
+        "General Civil Works"
+      ]
     },
     {
       "id": "mep",
@@ -96,7 +136,14 @@
       "summary": "Reliable mechanical, electrical and plumbing solutions integrated into your project.",
       "image": "assets/images/services/mep.jpg",
       "imageAlt": "Electrician installing and testing an electrical panel",
-      "items": ["Electrical Works", "Plumbing", "HVAC Coordination", "Lighting Installation", "Maintenance", "MEP Modification & Upgrades"]
+      "items": [
+        "Electrical Works",
+        "Plumbing",
+        "HVAC Coordination",
+        "Lighting Installation",
+        "Maintenance",
+        "MEP Modification & Upgrades"
+      ]
     },
     {
       "id": "carpentry",
@@ -104,7 +151,16 @@
       "summary": "Custom-made furniture, kitchens, wardrobes and joinery crafted to fit your space precisely.",
       "image": "assets/images/services/carpentry.jpg",
       "imageAlt": "Modern kitchen with custom wooden joinery and fluted island",
-      "items": ["Custom Furniture", "Wardrobes", "Kitchens", "TV Units", "Doors", "Wooden Partitions", "Built-in Storage", "Custom Joinery"]
+      "items": [
+        "Custom Furniture",
+        "Wardrobes",
+        "Kitchens",
+        "TV Units",
+        "Doors",
+        "Wooden Partitions",
+        "Built-in Storage",
+        "Custom Joinery"
+      ]
     },
     {
       "id": "fit-out",
@@ -112,7 +168,17 @@
       "summary": "Complete interior finishing for homes, offices, retail and hospitality spaces — ready to move in.",
       "image": "assets/images/services/fit-out.jpg",
       "imageAlt": "Bright office interior fit-out with modern furniture",
-      "items": ["False Ceilings", "Feature Walls", "Wall Treatments", "Decorative Elements", "Lighting", "Flooring", "Furniture", "Soft Furnishings", "Complete Interior Finishing"]
+      "items": [
+        "False Ceilings",
+        "Feature Walls",
+        "Wall Treatments",
+        "Decorative Elements",
+        "Lighting",
+        "Flooring",
+        "Furniture",
+        "Soft Furnishings",
+        "Complete Interior Finishing"
+      ]
     },
     {
       "id": "maintenance",
@@ -120,41 +186,286 @@
       "summary": "Dependable maintenance for villas, buildings and offices — keeping your property in top condition.",
       "image": "assets/images/services/maintenance.jpg",
       "imageAlt": "Well-maintained modern bathroom with glass shower",
-      "items": ["Building Maintenance", "Villa Maintenance", "Office Maintenance", "Electrical Maintenance", "Plumbing Maintenance", "AC/HVAC-related Coordination", "Carpentry Repairs", "Civil Repairs", "Preventive Maintenance"]
+      "items": [
+        "Building Maintenance",
+        "Villa Maintenance",
+        "Office Maintenance",
+        "Electrical Maintenance",
+        "Plumbing Maintenance",
+        "AC/HVAC-related Coordination",
+        "Carpentry Repairs",
+        "Civil Repairs",
+        "Preventive Maintenance"
+      ]
     }
   ],
 
-  "projectCategories": ["All", "Residential", "Commercial", "Interior Design", "Renovation", "Fit-Out", "Civil Works", "MEP", "Carpentry", "Maintenance"],
+  "projectCategories": [
+    "All",
+    "Residential",
+    "Commercial",
+    "Interior Design",
+    "Renovation",
+    "Fit-Out",
+    "Civil Works",
+    "MEP",
+    "Carpentry",
+    "Maintenance"
+  ],
 
   "projects": [
-    {"title": "Walnut & Marble TV Wall", "categories": ["Residential", "Carpentry", "Fit-Out"], "location": "", "description": "Floor-to-ceiling walnut joinery with backlit display niches framing a dark marble feature wall.", "image": "assets/images/projects/walnut-marble-tv-wall.jpg", "imageAlt": "Walnut & Marble TV Wall", "featured": true},
-    {"title": "Green Marble Vanity", "categories": ["Residential", "Interior Design", "Renovation"], "location": "", "description": "Full-height green marble feature wall and vanity with a backlit round mirror and walnut side panels.", "image": "assets/images/projects/green-marble-vanity.jpg", "imageAlt": "Green Marble Vanity", "featured": true},
-    {"title": "Marble & Timber Powder Room", "categories": ["Residential", "Interior Design"], "location": "", "description": "Marble walls and vanity with a backlit mirror, timber-clad surround and brass fittings.", "image": "assets/images/projects/marble-powder-room.jpg", "imageAlt": "Marble & Timber Powder Room", "featured": true},
-    {"title": "Illuminated Walnut Shelving", "categories": ["Residential", "Carpentry"], "location": "", "description": "Custom walnut shelving wall with integrated vertical LED lighting and a matching walnut door.", "image": "assets/images/projects/walnut-lit-shelving.jpg", "imageAlt": "Illuminated Walnut Shelving", "featured": true},
-    {"title": "Living Room Ceiling & Lighting", "categories": ["Residential", "Interior Design", "Fit-Out"], "location": "", "description": "Gypsum ceiling with cove lighting and recessed spotlights, finished with statement chandeliers.", "image": "assets/images/projects/living-room-cove-lighting.jpg", "imageAlt": "Living Room Ceiling & Lighting", "featured": true},
-    {"title": "Fluted Walnut TV Unit", "categories": ["Residential", "Carpentry"], "location": "", "description": "Walnut media wall with fluted panels, brass inlay strips and open display shelving.", "image": "assets/images/projects/walnut-tv-unit-brass.jpg", "imageAlt": "Fluted Walnut TV Unit", "featured": true},
-    {"title": "Botanical Mural Powder Room", "categories": ["Residential", "Interior Design", "Renovation"], "location": "", "description": "Statement botanical wall mural with a floating vanity, wall-hung WC and timber-look flooring.", "image": "assets/images/projects/botanical-powder-room.jpg", "imageAlt": "Botanical Mural Powder Room", "featured": true},
-    {"title": "Glass-Front Display Cabinetry", "categories": ["Residential", "Carpentry"], "location": "", "description": "Full-height black-framed glass cabinets with LED-lit shelves and handleless lower storage.", "image": "assets/images/projects/glass-display-cabinetry.jpg", "imageAlt": "Glass-Front Display Cabinetry", "featured": false},
-    {"title": "Stone-Effect Bathroom", "categories": ["Residential", "Renovation"], "location": "", "description": "Floor-to-ceiling stone-effect tiling, floating vanity, backlit mirror and lit display niches.", "image": "assets/images/projects/travertine-bathroom.jpg", "imageAlt": "Stone-Effect Bathroom", "featured": false},
-    {"title": "Walk-In Shower with Brass Fittings", "categories": ["Residential", "Renovation", "MEP"], "location": "", "description": "Level-access shower with linear drain, brushed brass shower system and concealed cistern.", "image": "assets/images/projects/brass-walk-in-shower.jpg", "imageAlt": "Walk-In Shower with Brass Fittings", "featured": false},
-    {"title": "Bathroom with Lit Niches", "categories": ["Residential", "Renovation"], "location": "", "description": "Glass shower enclosure, stone vanity and LED-lit recessed niches.", "image": "assets/images/projects/bathroom-lit-niches.jpg", "imageAlt": "Bathroom with Lit Niches", "featured": false},
-    {"title": "Shower Enclosure & Bath", "categories": ["Residential", "Renovation", "MEP"], "location": "", "description": "Frameless glass shower with rain head and lit niche beside a tiled built-in bathtub.", "image": "assets/images/projects/glass-shower-enclosure.jpg", "imageAlt": "Shower Enclosure & Bath", "featured": false},
-    {"title": "Black-Framed Shower & Marble Vanity", "categories": ["Residential", "Renovation"], "location": "", "description": "Black-framed glass shower with lit niches alongside a marble vanity top.", "image": "assets/images/projects/black-frame-shower-marble-vanity.jpg", "imageAlt": "Black-Framed Shower & Marble Vanity", "featured": false},
-    {"title": "Two-Tone Galley Kitchen", "categories": ["Residential", "Carpentry"], "location": "", "description": "Timber-look and blue-grey cabinetry with marble-effect worktops and plinth lighting.", "image": "assets/images/projects/two-tone-kitchen.jpg", "imageAlt": "Two-Tone Galley Kitchen", "featured": false},
-    {"title": "Handleless Kitchen", "categories": ["Residential", "Carpentry"], "location": "", "description": "Matte handleless cabinets, lit glass display unit, quartz worktop and under-cabinet lighting.", "image": "assets/images/projects/handleless-kitchen.jpg", "imageAlt": "Handleless Kitchen", "featured": false},
-    {"title": "Kitchen Tall Units", "categories": ["Residential", "Carpentry"], "location": "", "description": "Tall storage with built-in oven housing, fridge recess and a lit glass cabinet.", "image": "assets/images/projects/kitchen-tall-units.jpg", "imageAlt": "Kitchen Tall Units", "featured": false},
-    {"title": "Dressing & Study Unit", "categories": ["Residential", "Carpentry"], "location": "", "description": "Fluted cabinetry, walnut desktop, lit display niches and an illuminated mirror.", "image": "assets/images/projects/dressing-study-unit.jpg", "imageAlt": "Dressing & Study Unit", "featured": false},
-    {"title": "Walnut Sliding Wardrobe", "categories": ["Residential", "Carpentry"], "location": "", "description": "Floor-to-ceiling walnut sliding doors with an integrated oval mirror.", "image": "assets/images/projects/walnut-sliding-wardrobe.jpg", "imageAlt": "Walnut Sliding Wardrobe", "featured": false},
-    {"title": "Oak Shelving & Feature Wall", "categories": ["Residential", "Carpentry", "Fit-Out"], "location": "", "description": "Textured blue feature wall with an oak bookcase, suspended shelving and rattan-front cabinet.", "image": "assets/images/projects/oak-shelving-feature-wall.jpg", "imageAlt": "Oak Shelving & Feature Wall", "featured": false},
-    {"title": "Feature False Ceiling", "categories": ["Residential", "Fit-Out", "Civil Works"], "location": "", "description": "Multi-level gypsum ceiling with coloured finish, cove lighting and recessed spotlights.", "image": "assets/images/projects/feature-false-ceiling.jpg", "imageAlt": "Feature False Ceiling", "featured": false},
-    {"title": "Bedroom with Sculpted Ceiling", "categories": ["Residential", "Fit-Out"], "location": "", "description": "Curved gypsum ceiling with LED cove lighting and wall panelling with brass trims.", "image": "assets/images/projects/bedroom-cove-ceiling.jpg", "imageAlt": "Bedroom with Sculpted Ceiling", "featured": false},
-    {"title": "Master Bedroom Suite", "categories": ["Residential", "Fit-Out"], "location": "", "description": "Sculpted lit ceiling, fluted panel feature with LED edge lighting and a floating vanity.", "image": "assets/images/projects/bedroom-suite.jpg", "imageAlt": "Master Bedroom Suite", "featured": false},
-    {"title": "Dining Room Ceiling & Lighting", "categories": ["Residential", "Interior Design"], "location": "", "description": "Coffered ceiling with warm cove lighting and recessed spots over the dining area.", "image": "assets/images/projects/dining-room-chandelier.jpg", "imageAlt": "Dining Room Ceiling & Lighting", "featured": false},
-    {"title": "Family Lounge", "categories": ["Residential", "Interior Design"], "location": "", "description": "Recessed ceiling with warm cove lighting, wall sconces and recessed spotlights.", "image": "assets/images/projects/living-room-lounge.jpg", "imageAlt": "Family Lounge", "featured": false},
-    {"title": "Entrance Foyer", "categories": ["Residential", "Interior Design"], "location": "", "description": "Lit coffered ceiling with cornice detailing above an arched-panel double door.", "image": "assets/images/projects/entrance-foyer.jpg", "imageAlt": "Entrance Foyer", "featured": false},
-    {"title": "Majlis Seating Area", "categories": ["Residential", "Interior Design"], "location": "", "description": "Lit coffered ceiling with cornice detailing over a traditional floor-seating corner.", "image": "assets/images/projects/majlis-corner.jpg", "imageAlt": "Majlis Seating Area", "featured": false},
-    {"title": "Villa Exterior", "categories": ["Residential", "Civil Works"], "location": "", "description": "Villa facade with arched balconies and a timber pergola.", "image": "assets/images/projects/villa-exterior-night.jpg", "imageAlt": "Villa Exterior", "featured": false},
-    {"title": "TV Wall — 3D Visualization", "categories": ["Residential", "Interior Design"], "location": "", "description": "3D design visualization of a slatted timber media wall, prepared for the client before execution.", "image": "assets/images/projects/tv-wall-3d-visualization.jpg", "imageAlt": "TV Wall — 3D Visualization", "featured": false}
+    {
+      "title": "Walnut & Marble TV Wall",
+      "categories": ["Residential", "Carpentry", "Fit-Out"],
+      "location": "",
+      "description": "Floor-to-ceiling walnut joinery with backlit display niches framing a dark marble feature wall.",
+      "image": "assets/images/projects/walnut-marble-tv-wall.jpg",
+      "imageAlt": "Walnut & Marble TV Wall",
+      "featured": true
+    },
+    {
+      "title": "Green Marble Vanity",
+      "categories": ["Residential", "Interior Design", "Renovation"],
+      "location": "",
+      "description": "Full-height green marble feature wall and vanity with a backlit round mirror and walnut side panels.",
+      "image": "assets/images/projects/green-marble-vanity.jpg",
+      "imageAlt": "Green Marble Vanity",
+      "featured": true
+    },
+    {
+      "title": "Marble & Timber Powder Room",
+      "categories": ["Residential", "Interior Design"],
+      "location": "",
+      "description": "Marble walls and vanity with a backlit mirror, timber-clad surround and brass fittings.",
+      "image": "assets/images/projects/marble-powder-room.jpg",
+      "imageAlt": "Marble & Timber Powder Room",
+      "featured": true
+    },
+    {
+      "title": "Illuminated Walnut Shelving",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Custom walnut shelving wall with integrated vertical LED lighting and a matching walnut door.",
+      "image": "assets/images/projects/walnut-lit-shelving.jpg",
+      "imageAlt": "Illuminated Walnut Shelving",
+      "featured": true
+    },
+    {
+      "title": "Living Room Ceiling & Lighting",
+      "categories": ["Residential", "Interior Design", "Fit-Out"],
+      "location": "",
+      "description": "Gypsum ceiling with cove lighting and recessed spotlights, finished with statement chandeliers.",
+      "image": "assets/images/projects/living-room-cove-lighting.jpg",
+      "imageAlt": "Living Room Ceiling & Lighting",
+      "featured": true
+    },
+    {
+      "title": "Fluted Walnut TV Unit",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Walnut media wall with fluted panels, brass inlay strips and open display shelving.",
+      "image": "assets/images/projects/walnut-tv-unit-brass.jpg",
+      "imageAlt": "Fluted Walnut TV Unit",
+      "featured": true
+    },
+    {
+      "title": "Botanical Mural Powder Room",
+      "categories": ["Residential", "Interior Design", "Renovation"],
+      "location": "",
+      "description": "Statement botanical wall mural with a floating vanity, wall-hung WC and timber-look flooring.",
+      "image": "assets/images/projects/botanical-powder-room.jpg",
+      "imageAlt": "Botanical Mural Powder Room",
+      "featured": true
+    },
+    {
+      "title": "Glass-Front Display Cabinetry",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Full-height black-framed glass cabinets with LED-lit shelves and handleless lower storage.",
+      "image": "assets/images/projects/glass-display-cabinetry.jpg",
+      "imageAlt": "Glass-Front Display Cabinetry",
+      "featured": false
+    },
+    {
+      "title": "Stone-Effect Bathroom",
+      "categories": ["Residential", "Renovation"],
+      "location": "",
+      "description": "Floor-to-ceiling stone-effect tiling, floating vanity, backlit mirror and lit display niches.",
+      "image": "assets/images/projects/travertine-bathroom.jpg",
+      "imageAlt": "Stone-Effect Bathroom",
+      "featured": false
+    },
+    {
+      "title": "Walk-In Shower with Brass Fittings",
+      "categories": ["Residential", "Renovation", "MEP"],
+      "location": "",
+      "description": "Level-access shower with linear drain, brushed brass shower system and concealed cistern.",
+      "image": "assets/images/projects/brass-walk-in-shower.jpg",
+      "imageAlt": "Walk-In Shower with Brass Fittings",
+      "featured": false
+    },
+    {
+      "title": "Bathroom with Lit Niches",
+      "categories": ["Residential", "Renovation"],
+      "location": "",
+      "description": "Glass shower enclosure, stone vanity and LED-lit recessed niches.",
+      "image": "assets/images/projects/bathroom-lit-niches.jpg",
+      "imageAlt": "Bathroom with Lit Niches",
+      "featured": false
+    },
+    {
+      "title": "Shower Enclosure & Bath",
+      "categories": ["Residential", "Renovation", "MEP"],
+      "location": "",
+      "description": "Frameless glass shower with rain head and lit niche beside a tiled built-in bathtub.",
+      "image": "assets/images/projects/glass-shower-enclosure.jpg",
+      "imageAlt": "Shower Enclosure & Bath",
+      "featured": false
+    },
+    {
+      "title": "Black-Framed Shower & Marble Vanity",
+      "categories": ["Residential", "Renovation"],
+      "location": "",
+      "description": "Black-framed glass shower with lit niches alongside a marble vanity top.",
+      "image": "assets/images/projects/black-frame-shower-marble-vanity.jpg",
+      "imageAlt": "Black-Framed Shower & Marble Vanity",
+      "featured": false
+    },
+    {
+      "title": "Two-Tone Galley Kitchen",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Timber-look and blue-grey cabinetry with marble-effect worktops and plinth lighting.",
+      "image": "assets/images/projects/two-tone-kitchen.jpg",
+      "imageAlt": "Two-Tone Galley Kitchen",
+      "featured": false
+    },
+    {
+      "title": "Handleless Kitchen",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Matte handleless cabinets, lit glass display unit, quartz worktop and under-cabinet lighting.",
+      "image": "assets/images/projects/handleless-kitchen.jpg",
+      "imageAlt": "Handleless Kitchen",
+      "featured": false
+    },
+    {
+      "title": "Kitchen Tall Units",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Tall storage with built-in oven housing, fridge recess and a lit glass cabinet.",
+      "image": "assets/images/projects/kitchen-tall-units.jpg",
+      "imageAlt": "Kitchen Tall Units",
+      "featured": false
+    },
+    {
+      "title": "Dressing & Study Unit",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Fluted cabinetry, walnut desktop, lit display niches and an illuminated mirror.",
+      "image": "assets/images/projects/dressing-study-unit.jpg",
+      "imageAlt": "Dressing & Study Unit",
+      "featured": false
+    },
+    {
+      "title": "Walnut Sliding Wardrobe",
+      "categories": ["Residential", "Carpentry"],
+      "location": "",
+      "description": "Floor-to-ceiling walnut sliding doors with an integrated oval mirror.",
+      "image": "assets/images/projects/walnut-sliding-wardrobe.jpg",
+      "imageAlt": "Walnut Sliding Wardrobe",
+      "featured": false
+    },
+    {
+      "title": "Oak Shelving & Feature Wall",
+      "categories": ["Residential", "Carpentry", "Fit-Out"],
+      "location": "",
+      "description": "Textured blue feature wall with an oak bookcase, suspended shelving and rattan-front cabinet.",
+      "image": "assets/images/projects/oak-shelving-feature-wall.jpg",
+      "imageAlt": "Oak Shelving & Feature Wall",
+      "featured": false
+    },
+    {
+      "title": "Feature False Ceiling",
+      "categories": ["Residential", "Fit-Out", "Civil Works"],
+      "location": "",
+      "description": "Multi-level gypsum ceiling with coloured finish, cove lighting and recessed spotlights.",
+      "image": "assets/images/projects/feature-false-ceiling.jpg",
+      "imageAlt": "Feature False Ceiling",
+      "featured": false
+    },
+    {
+      "title": "Bedroom with Sculpted Ceiling",
+      "categories": ["Residential", "Fit-Out"],
+      "location": "",
+      "description": "Curved gypsum ceiling with LED cove lighting and wall panelling with brass trims.",
+      "image": "assets/images/projects/bedroom-cove-ceiling.jpg",
+      "imageAlt": "Bedroom with Sculpted Ceiling",
+      "featured": false
+    },
+    {
+      "title": "Master Bedroom Suite",
+      "categories": ["Residential", "Fit-Out"],
+      "location": "",
+      "description": "Sculpted lit ceiling, fluted panel feature with LED edge lighting and a floating vanity.",
+      "image": "assets/images/projects/bedroom-suite.jpg",
+      "imageAlt": "Master Bedroom Suite",
+      "featured": false
+    },
+    {
+      "title": "Dining Room Ceiling & Lighting",
+      "categories": ["Residential", "Interior Design"],
+      "location": "",
+      "description": "Coffered ceiling with warm cove lighting and recessed spots over the dining area.",
+      "image": "assets/images/projects/dining-room-chandelier.jpg",
+      "imageAlt": "Dining Room Ceiling & Lighting",
+      "featured": false
+    },
+    {
+      "title": "Family Lounge",
+      "categories": ["Residential", "Interior Design"],
+      "location": "",
+      "description": "Recessed ceiling with warm cove lighting, wall sconces and recessed spotlights.",
+      "image": "assets/images/projects/living-room-lounge.jpg",
+      "imageAlt": "Family Lounge",
+      "featured": false
+    },
+    {
+      "title": "Entrance Foyer",
+      "categories": ["Residential", "Interior Design"],
+      "location": "",
+      "description": "Lit coffered ceiling with cornice detailing above an arched-panel double door.",
+      "image": "assets/images/projects/entrance-foyer.jpg",
+      "imageAlt": "Entrance Foyer",
+      "featured": false
+    },
+    {
+      "title": "Majlis Seating Area",
+      "categories": ["Residential", "Interior Design"],
+      "location": "",
+      "description": "Lit coffered ceiling with cornice detailing over a traditional floor-seating corner.",
+      "image": "assets/images/projects/majlis-corner.jpg",
+      "imageAlt": "Majlis Seating Area",
+      "featured": false
+    },
+    {
+      "title": "Villa Exterior",
+      "categories": ["Residential", "Civil Works"],
+      "location": "",
+      "description": "Villa facade with arched balconies and a timber pergola.",
+      "image": "assets/images/projects/villa-exterior-night.jpg",
+      "imageAlt": "Villa Exterior",
+      "featured": false
+    },
+    {
+      "title": "TV Wall — 3D Visualization",
+      "categories": ["Residential", "Interior Design"],
+      "location": "",
+      "description": "3D design visualization of a slatted timber media wall, prepared for the client before execution.",
+      "image": "assets/images/projects/tv-wall-3d-visualization.jpg",
+      "imageAlt": "TV Wall — 3D Visualization",
+      "featured": false
+    }
   ],
 
   "testimonials": [
@@ -178,14 +489,37 @@
           "image": "assets/images/site/hero-villa.jpg",
           "imageAlt": "Modern luxury villa with swimming pool",
           "buttons": [
-            { "label": "Request a Consultation", "href": "#/contact", "style": "gold" },
-            { "label": "Explore Our Services", "href": "#/services", "style": "outline-light" },
-            { "label": "Chat With Us on WhatsApp", "href": "whatsapp", "style": "whatsapp" }
+            {
+              "label": "Request a Consultation",
+              "href": "#/contact",
+              "style": "gold"
+            },
+            {
+              "label": "Explore Our Services",
+              "href": "#/services",
+              "style": "outline-light"
+            },
+            {
+              "label": "Chat With Us on WhatsApp",
+              "href": "whatsapp",
+              "style": "whatsapp"
+            }
           ]
         },
         {
           "type": "marquee",
-          "items": ["Interior Design", "General Contracting", "Building Renovation", "Civil Works", "MEP Services", "Carpentry & Joinery", "Interior Fit-Out", "2D & 3D Design", "Space Planning", "Property Maintenance"]
+          "items": [
+            "Interior Design",
+            "General Contracting",
+            "Building Renovation",
+            "Civil Works",
+            "MEP Services",
+            "Carpentry & Joinery",
+            "Interior Fit-Out",
+            "2D & 3D Design",
+            "Space Planning",
+            "Property Maintenance"
+          ]
         },
         {
           "type": "intro",
@@ -196,13 +530,28 @@
             "Work with a single team from initial design through execution and maintenance — no handoffs, no disconnects, one point of accountability."
           ],
           "steps": [
-            { "title": "Design", "text": "Interior concepts, space planning and 2D/3D visuals shaped around your lifestyle, brand and budget." },
-            { "title": "Build", "text": "Civil works, MEP, carpentry and finishing carried out by our own supervised teams." },
-            { "title": "Maintain", "text": "Dependable maintenance and support after handover, whenever you need it." }
+            {
+              "title": "Design",
+              "text": "Interior concepts, space planning and 2D/3D visuals shaped around your lifestyle, brand and budget."
+            },
+            {
+              "title": "Build",
+              "text": "Civil works, MEP, carpentry and finishing carried out by our own supervised teams."
+            },
+            {
+              "title": "Maintain",
+              "text": "Dependable maintenance and support after handover, whenever you need it."
+            }
           ],
           "images": [
-            { "src": "assets/images/site/living-room.jpg", "alt": "Contemporary open-plan living room" },
-            { "src": "assets/images/site/dining-green.jpg", "alt": "Elegant dining room with green velvet chairs" }
+            {
+              "src": "assets/images/site/living-room.jpg",
+              "alt": "Contemporary open-plan living room"
+            },
+            {
+              "src": "assets/images/site/dining-green.jpg",
+              "alt": "Elegant dining room with green velvet chairs"
+            }
           ]
         },
         {
@@ -212,12 +561,30 @@
           "title": "Experienced Team. Professional Execution. Complete Solutions.",
           "lead": "A UAE-based team combining creative design thinking with disciplined technical delivery — for villas, apartments, offices, retail and hospitality spaces.",
           "items": [
-            { "title": "Experienced UAE Team", "text": "Experienced engineers, supervisors, technicians and skilled workers with strong knowledge of UAE project requirements." },
-            { "title": "Quality Workmanship", "text": "We focus on careful execution, quality materials and attention to detail throughout every stage of the project." },
-            { "title": "Budget-Conscious Solutions", "text": "Practical and cost-conscious solutions designed to deliver value without compromising on quality." },
-            { "title": "Complete Solutions", "text": "From 2D/3D design and planning to civil, MEP, carpentry, interiors, renovation and maintenance." },
-            { "title": "Professional Project Execution", "text": "Structured planning, supervision and coordination to help keep projects organized and efficiently executed." },
-            { "title": "Residential & Commercial Expertise", "text": "Solutions tailored for villas, apartments, offices, retail spaces, hospitality environments and commercial properties." }
+            {
+              "title": "Experienced UAE Team",
+              "text": "Experienced engineers, supervisors, technicians and skilled workers with strong knowledge of UAE project requirements."
+            },
+            {
+              "title": "Quality Workmanship",
+              "text": "We focus on careful execution, quality materials and attention to detail throughout every stage of the project."
+            },
+            {
+              "title": "Budget-Conscious Solutions",
+              "text": "Practical and cost-conscious solutions designed to deliver value without compromising on quality."
+            },
+            {
+              "title": "Complete Solutions",
+              "text": "From 2D/3D design and planning to civil, MEP, carpentry, interiors, renovation and maintenance."
+            },
+            {
+              "title": "Professional Project Execution",
+              "text": "Structured planning, supervision and coordination to help keep projects organized and efficiently executed."
+            },
+            {
+              "title": "Residential & Commercial Expertise",
+              "text": "Solutions tailored for villas, apartments, offices, retail spaces, hospitality environments and commercial properties."
+            }
           ]
         },
         {
@@ -243,11 +610,26 @@
           "title": "A Clear, Five-Step Path From Idea to Handover",
           "lead": "Structured planning, supervision and coordination keep every project organized and efficiently executed.",
           "steps": [
-            { "title": "Consultation", "text": "Understand the client's requirements, budget and vision." },
-            { "title": "Design & Planning", "text": "Develop concepts, layouts, material selections and 2D/3D designs." },
-            { "title": "Quotation", "text": "Provide a clear and practical project proposal based on the required scope." },
-            { "title": "Execution", "text": "Our engineers, supervisors and skilled workforce coordinate and execute the project." },
-            { "title": "Handover & Support", "text": "Complete the project with attention to finishing quality and provide ongoing maintenance support when required." }
+            {
+              "title": "Consultation",
+              "text": "Understand the client's requirements, budget and vision."
+            },
+            {
+              "title": "Design & Planning",
+              "text": "Develop concepts, layouts, material selections and 2D/3D designs."
+            },
+            {
+              "title": "Quotation",
+              "text": "Provide a clear and practical project proposal based on the required scope."
+            },
+            {
+              "title": "Execution",
+              "text": "Our engineers, supervisors and skilled workforce coordinate and execute the project."
+            },
+            {
+              "title": "Handover & Support",
+              "text": "Complete the project with attention to finishing quality and provide ongoing maintenance support when required."
+            }
           ]
         },
         {
@@ -258,11 +640,39 @@
           "image": "assets/images/site/office.jpg",
           "imageAlt": "Modern commercial office interior",
           "groups": [
-            { "title": "Residential", "items": ["Villa owners", "Homeowners", "Apartment owners", "Landlords & investors"] },
-            { "title": "Commercial", "items": ["Offices & corporate clients", "Retail shops", "Restaurants & cafés", "Hotels & hospitality"] },
-            { "title": "Property", "items": ["Property management companies", "Facility management companies", "Real estate companies", "Developers"] }
+            {
+              "title": "Residential",
+              "items": [
+                "Villa owners",
+                "Homeowners",
+                "Apartment owners",
+                "Landlords & investors"
+              ]
+            },
+            {
+              "title": "Commercial",
+              "items": [
+                "Offices & corporate clients",
+                "Retail shops",
+                "Restaurants & cafés",
+                "Hotels & hospitality"
+              ]
+            },
+            {
+              "title": "Property",
+              "items": [
+                "Property management companies",
+                "Facility management companies",
+                "Real estate companies",
+                "Developers"
+              ]
+            }
           ],
-          "button": { "label": "Talk to Our Team", "href": "#/contact", "style": "green" }
+          "button": {
+            "label": "Talk to Our Team",
+            "href": "#/contact",
+            "style": "green"
+          }
         },
         {
           "type": "cta",
@@ -272,8 +682,16 @@
           "image": "assets/images/site/villa-evening.jpg",
           "imageAlt": "Contemporary villa at dusk",
           "buttons": [
-            { "label": "Request a Consultation", "href": "#/contact", "style": "gold" },
-            { "label": "Chat on WhatsApp", "href": "whatsapp", "style": "whatsapp" }
+            {
+              "label": "Request a Consultation",
+              "href": "#/contact",
+              "style": "gold"
+            },
+            {
+              "label": "Chat on WhatsApp",
+              "href": "whatsapp",
+              "style": "whatsapp"
+            }
           ]
         }
       ]
@@ -309,7 +727,13 @@
           "kicker": "Project Experience",
           "title": "Experience With Corporate & Private Clients",
           "text": "We have successfully completed projects for corporate and private clients, including work associated with organizations such as:",
-          "names": ["Sinyar", "Ejadah", "Sea Palace", "Khidmah", "Numerous Private Clients"],
+          "names": [
+            "Sinyar",
+            "Ejadah",
+            "Sea Palace",
+            "Khidmah",
+            "Numerous Private Clients"
+          ],
           "note": "Names listed reflect company-provided project experience and do not imply partnership or endorsement."
         },
         {
@@ -318,7 +742,14 @@
             {
               "label": "Our Mission",
               "text": "To deliver reliable, high-quality contracting, interior design and maintenance solutions that combine thoughtful design, skilled execution and practical value for every client.",
-              "points": ["Quality", "Reliability", "Customer Satisfaction", "Professional Execution", "Value for Money", "Long-term Relationships"]
+              "points": [
+                "Quality",
+                "Reliability",
+                "Customer Satisfaction",
+                "Professional Execution",
+                "Value for Money",
+                "Long-term Relationships"
+              ]
             },
             {
               "label": "Our Vision",
@@ -334,18 +765,40 @@
           "title": "Experienced Team. Professional Execution. Complete Solutions.",
           "lead": "",
           "items": [
-            { "title": "UAE Project Experience", "text": "Practical, on-the-ground experience delivering residential and commercial work across the UAE." },
-            { "title": "Engineers & Supervisors", "text": "Experienced engineers and skilled supervisors overseeing planning, coordination and site work." },
-            { "title": "Skilled Workforce", "text": "Our own technicians and tradespeople for civil, MEP, carpentry and finishing works." },
-            { "title": "Quality-Focused Execution", "text": "Careful workmanship and attention to finishing detail at every stage." },
-            { "title": "Budget-Conscious Solutions", "text": "Practical options that deliver value without compromising on standards." },
-            { "title": "End-to-End Delivery", "text": "Design, execution, renovation and maintenance — one accountable team." }
+            {
+              "title": "UAE Project Experience",
+              "text": "Practical, on-the-ground experience delivering residential and commercial work across the UAE."
+            },
+            {
+              "title": "Engineers & Supervisors",
+              "text": "Experienced engineers and skilled supervisors overseeing planning, coordination and site work."
+            },
+            {
+              "title": "Skilled Workforce",
+              "text": "Our own technicians and tradespeople for civil, MEP, carpentry and finishing works."
+            },
+            {
+              "title": "Quality-Focused Execution",
+              "text": "Careful workmanship and attention to finishing detail at every stage."
+            },
+            {
+              "title": "Budget-Conscious Solutions",
+              "text": "Practical options that deliver value without compromising on standards."
+            },
+            {
+              "title": "End-to-End Delivery",
+              "text": "Design, execution, renovation and maintenance — one accountable team."
+            }
           ]
         },
         {
           "type": "statement",
           "text": "Whether it is a complete interior transformation, renovation, fit-out, civil or MEP work, or ongoing property maintenance, Florel Core is ready to help turn your requirements into a finished space.",
-          "button": { "label": "Start Your Project", "href": "#/contact", "style": "gold" }
+          "button": {
+            "label": "Start Your Project",
+            "href": "#/contact",
+            "style": "gold"
+          }
         }
       ]
     },
@@ -365,7 +818,11 @@
         { "type": "serviceIndex" },
         {
           "type": "serviceDetails",
-          "button": { "label": "Get a Project Quote", "href": "#/contact", "style": "green" }
+          "button": {
+            "label": "Get a Project Quote",
+            "href": "#/contact",
+            "style": "green"
+          }
         },
         {
           "type": "process",
@@ -373,11 +830,26 @@
           "title": "A Clear, Five-Step Path From Idea to Handover",
           "lead": "",
           "steps": [
-            { "title": "Consultation", "text": "Understand the client's requirements, budget and vision." },
-            { "title": "Design & Planning", "text": "Develop concepts, layouts, material selections and 2D/3D designs." },
-            { "title": "Quotation", "text": "Provide a clear and practical project proposal based on the required scope." },
-            { "title": "Execution", "text": "Our engineers, supervisors and skilled workforce coordinate and execute the project." },
-            { "title": "Handover & Support", "text": "Complete the project with attention to finishing quality and provide ongoing maintenance support when required." }
+            {
+              "title": "Consultation",
+              "text": "Understand the client's requirements, budget and vision."
+            },
+            {
+              "title": "Design & Planning",
+              "text": "Develop concepts, layouts, material selections and 2D/3D designs."
+            },
+            {
+              "title": "Quotation",
+              "text": "Provide a clear and practical project proposal based on the required scope."
+            },
+            {
+              "title": "Execution",
+              "text": "Our engineers, supervisors and skilled workforce coordinate and execute the project."
+            },
+            {
+              "title": "Handover & Support",
+              "text": "Complete the project with attention to finishing quality and provide ongoing maintenance support when required."
+            }
           ]
         },
         {
@@ -388,8 +860,16 @@
           "image": "assets/images/site/villa-evening.jpg",
           "imageAlt": "Contemporary villa at dusk",
           "buttons": [
-            { "label": "Talk to Our Team", "href": "#/contact", "style": "gold" },
-            { "label": "Chat on WhatsApp", "href": "whatsapp", "style": "whatsapp" }
+            {
+              "label": "Talk to Our Team",
+              "href": "#/contact",
+              "style": "gold"
+            },
+            {
+              "label": "Chat on WhatsApp",
+              "href": "whatsapp",
+              "style": "whatsapp"
+            }
           ]
         }
       ]
@@ -416,8 +896,16 @@
           "image": "assets/images/site/villa-evening.jpg",
           "imageAlt": "Contemporary villa at dusk",
           "buttons": [
-            { "label": "Request a Consultation", "href": "#/contact", "style": "gold" },
-            { "label": "Chat on WhatsApp", "href": "whatsapp", "style": "whatsapp" }
+            {
+              "label": "Request a Consultation",
+              "href": "#/contact",
+              "style": "gold"
+            },
+            {
+              "label": "Chat on WhatsApp",
+              "href": "whatsapp",
+              "style": "whatsapp"
+            }
           ]
         }
       ]
@@ -444,8 +932,16 @@
           "image": "assets/images/site/villa-evening.jpg",
           "imageAlt": "Contemporary villa at dusk",
           "buttons": [
-            { "label": "Request a Consultation", "href": "#/contact", "style": "gold" },
-            { "label": "Chat on WhatsApp", "href": "whatsapp", "style": "whatsapp" }
+            {
+              "label": "Request a Consultation",
+              "href": "#/contact",
+              "style": "gold"
+            },
+            {
+              "label": "Chat on WhatsApp",
+              "href": "whatsapp",
+              "style": "whatsapp"
+            }
           ]
         }
       ]
@@ -473,16 +969,101 @@
           "sendVia": "whatsapp",
           "endpoint": "",
           "fields": [
-            { "name": "name", "label": "Full Name", "type": "text", "required": true, "placeholder": "Your full name", "width": "half" },
-            { "name": "company", "label": "Company Name", "type": "text", "required": false, "placeholder": "Company (if applicable)", "width": "half" },
-            { "name": "phone", "label": "Phone Number", "type": "tel", "required": true, "placeholder": "+971 5X XXX XXXX", "width": "half" },
-            { "name": "email", "label": "Email", "type": "email", "required": false, "placeholder": "you@example.com", "width": "half" },
-            { "name": "projectType", "label": "Project Type", "type": "select", "required": false, "options": ["Villa", "Apartment", "Office", "Retail Shop", "Restaurant / Café", "Hotel / Hospitality", "Commercial Building", "Other"], "width": "half" },
-            { "name": "location", "label": "Location", "type": "text", "required": false, "placeholder": "e.g. Abu Dhabi, Dubai", "width": "half" },
-            { "name": "service", "label": "Required Service", "type": "select", "required": false, "options": "services", "width": "half" },
-            { "name": "budget", "label": "Approximate Budget", "type": "select", "required": false, "options": ["Under AED 50,000", "AED 50,000 – 150,000", "AED 150,000 – 500,000", "Above AED 500,000", "Not sure yet"], "width": "half" },
-            { "name": "description", "label": "Project Description", "type": "textarea", "required": false, "placeholder": "Tell us about your space, scope and timeline", "width": "full" },
-            { "name": "contactMethod", "label": "Preferred Contact Method", "type": "radio", "required": false, "options": ["WhatsApp", "Email"], "width": "full" }
+            {
+              "name": "name",
+              "label": "Full Name",
+              "type": "text",
+              "required": true,
+              "placeholder": "Your full name",
+              "width": "half"
+            },
+            {
+              "name": "company",
+              "label": "Company Name",
+              "type": "text",
+              "required": false,
+              "placeholder": "Company (if applicable)",
+              "width": "half"
+            },
+            {
+              "name": "phone",
+              "label": "Phone Number",
+              "type": "tel",
+              "required": true,
+              "placeholder": "+971 5X XXX XXXX",
+              "width": "half"
+            },
+            {
+              "name": "email",
+              "label": "Email",
+              "type": "email",
+              "required": false,
+              "placeholder": "you@example.com",
+              "width": "half"
+            },
+            {
+              "name": "projectType",
+              "label": "Project Type",
+              "type": "select",
+              "required": false,
+              "options": [
+                "Villa",
+                "Apartment",
+                "Office",
+                "Retail Shop",
+                "Restaurant / Café",
+                "Hotel / Hospitality",
+                "Commercial Building",
+                "Other"
+              ],
+              "width": "half"
+            },
+            {
+              "name": "location",
+              "label": "Location",
+              "type": "text",
+              "required": false,
+              "placeholder": "e.g. Abu Dhabi, Dubai",
+              "width": "half"
+            },
+            {
+              "name": "service",
+              "label": "Required Service",
+              "type": "select",
+              "required": false,
+              "options": "services",
+              "width": "half"
+            },
+            {
+              "name": "budget",
+              "label": "Approximate Budget",
+              "type": "select",
+              "required": false,
+              "options": [
+                "Under AED 50,000",
+                "AED 50,000 – 150,000",
+                "AED 150,000 – 500,000",
+                "Above AED 500,000",
+                "Not sure yet"
+              ],
+              "width": "half"
+            },
+            {
+              "name": "description",
+              "label": "Project Description",
+              "type": "textarea",
+              "required": false,
+              "placeholder": "Tell us about your space, scope and timeline",
+              "width": "full"
+            },
+            {
+              "name": "contactMethod",
+              "label": "Preferred Contact Method",
+              "type": "radio",
+              "required": false,
+              "options": ["WhatsApp", "Email"],
+              "width": "full"
+            }
           ]
         }
       ]
@@ -494,7 +1075,16 @@
     "quickLinksTitle": "Quick Links",
     "servicesTitle": "Services",
     "contactTitle": "Contact",
-    "serviceLinks": ["interior-design", "general-contracting", "renovation", "civil-works", "mep", "carpentry", "fit-out", "maintenance"],
+    "serviceLinks": [
+      "interior-design",
+      "general-contracting",
+      "renovation",
+      "civil-works",
+      "mep",
+      "carpentry",
+      "fit-out",
+      "maintenance"
+    ],
     "copyright": "© 2026 Florel Core General Contracting and Interior Design LLC. All Rights Reserved."
   }
 }
